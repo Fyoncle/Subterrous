@@ -89,7 +89,7 @@ You can either report it on [Github](https://github.com/Heccology/Subterrous/iss
 - Extra Glass Bulb color variants
 ### [Gleam](https://modrinth.com/mod/jadens-gleam)
 - Colored light providers for all light-emitting blocks
-- ### [More Axolotl Variants Mod](https://modrinth.com/mod/mavm)
+### [More Axolotl Variants Mod](https://modrinth.com/mod/mavm)
 - Subterrous variants can spawn alongside vanilla variants
 - Each axolotl gets their own look when bucketed
 
